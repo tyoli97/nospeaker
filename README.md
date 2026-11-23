@@ -10,6 +10,8 @@
 ─  haptic voice synthesis  ─────────────────────────────  trackpad  ─
 ```
 
+Made by [Tyler](https://github.com/tyoli97) and [Max](https://github.com/maxmarchione)
+
 **Mute your Mac. Your trackpad will still talk.**
 
 There's no speaker in a MacBook trackpad, just a small haptic motor that taps the glass so you feel a click.
@@ -43,7 +45,7 @@ to [play.sh](play.sh) in this repo, so you can read what it runs first.
 
 `[ download ]`
 
-Grab `nospeaker.zip` from the [latest release](https://github.com/os6/nospeaker/releases/latest),
+Grab `nospeaker.zip` from the [latest release](https://github.com/tyoli97/nospeaker/releases/latest),
 unzip it and run `./nospeaker` in Terminal. Signed with a Developer ID and notarized by Apple.
 
 `[ from source ]`
@@ -52,7 +54,7 @@ Needs Xcode or the Command Line Tools (`xcode-select --install`). Builds one pro
 and Intel Macs.
 
 ```sh
-git clone https://github.com/os6/nospeaker
+git clone https://github.com/tyoli97/nospeaker
 cd nospeaker
 ./build.sh
 ./nospeaker
@@ -149,4 +151,4 @@ measured on a MacBook.
 ──────────────────────  thanks for listening  ───────────────────────
 ```
 
-Made by [Cody Collier](https://x.com/codycollier) · [a90.com](https://a90.com) · [MIT license](LICENSE)
+
