@@ -10,7 +10,7 @@
 ─  haptic voice synthesis  ─────────────────────────────  trackpad  ─
 ```
 
-Made by [Tyler](https://github.com/tyoli97) and [Max](https://github.com/maxmarchione)
+Made by [Tyler](https://github.com/tyoli97) and [Ole](https://github.com/ole-lehmann)
 
 **Mute your Mac. Your trackpad will still talk.**
 
