@@ -6,7 +6,7 @@
 //
 //   nospeaker                      the show: about a minute and a half, in the terminal
 //   nospeaker "any words"          say something
-//   nospeaker --sweep              a rising tone from 100 Hz to 5 kHz 
+//   nospeaker --sweep              a rising tone from 100 Hz to 7 kHz 
 //   options                        --voice <name> (any voice from `say -v '?'`), --dark, --plain
 //
 // How it talks: macOS's own voice (`say`) speaks the line into memory. Every 10 ms, linear prediction finds
